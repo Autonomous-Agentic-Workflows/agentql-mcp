@@ -1,3 +1,5 @@
+> Imported copy of [tinyfish-io/agentql-mcp](https://github.com/tinyfish-io/agentql-mcp) by tinyfish-io, kept for reference.
+
 # AgentQL MCP Server
 
 This is a Model Context Protocol (MCP) server that integrates [AgentQL](https://agentql.com)'s data extraction capabilities.
